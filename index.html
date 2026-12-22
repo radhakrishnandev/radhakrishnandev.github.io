@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Rajendran Radhakrishnan — Cloud Engineering Specialist</title>
+  <title>Radhakrishnan Rajendiran — Specialist in Cloud Engineering</title>
   <style>
     :root {
       --bg: #f8fafc;
@@ -13,6 +13,10 @@
       --border: #e2e8f0;
       --accent: #2563eb;
       --chip: #eff6ff;
+      --active-bg: #dcfce7;
+      --active-text: #166534;
+      --expired-bg: #f1f5f9;
+      --expired-text: #475569;
     }
     @media (prefers-color-scheme: dark) {
       :root {
@@ -23,6 +27,10 @@
         --border: #1e293b;
         --accent: #60a5fa;
         --chip: #172554;
+        --active-bg: #052e16;
+        --active-text: #86efac;
+        --expired-bg: #1e293b;
+        --expired-text: #94a3b8;
       }
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -37,7 +45,8 @@
     header { margin-bottom: 2.5rem; }
     h1 { font-size: clamp(1.9rem, 4vw, 2.6rem); letter-spacing: -0.02em; }
     .role { color: var(--accent); font-weight: 600; font-size: 1.1rem; margin: 0.35rem 0; }
-    .summary { color: var(--muted); max-width: 640px; margin-top: 0.75rem; }
+    .headline { color: var(--muted); font-size: 0.96rem; margin-top: 0.5rem; max-width: 700px; }
+    .summary { color: var(--muted); max-width: 680px; margin-top: 0.75rem; }
     .links { display: flex; flex-wrap: wrap; gap: 0.7rem; margin-top: 1.35rem; }
     .btn {
       display: inline-block;
@@ -51,6 +60,7 @@
       color: var(--text);
     }
     .btn.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .btn:hover { opacity: 0.9; }
     section { margin-bottom: 2.4rem; }
     h2 {
       font-size: 1.15rem;
@@ -72,13 +82,45 @@
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
+      align-items: baseline;
       gap: 0.4rem;
-      margin-bottom: 0.4rem;
+      margin-bottom: 0.35rem;
     }
     .card h3 { font-size: 1.05rem; }
     .meta { color: var(--muted); font-size: 0.9rem; }
+    .submeta { color: var(--muted); font-size: 0.85rem; margin-top: 0.25rem; }
+    .cert-link {
+      display: inline-block;
+      margin-top: 0.55rem;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .cert-link:hover { text-decoration: underline; }
+    .badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.15rem 0.55rem;
+      border-radius: 999px;
+      margin-left: 0.4rem;
+      vertical-align: middle;
+    }
+    .badge.active { background: var(--active-bg); color: var(--active-text); }
+    .badge.expired { background: var(--expired-bg); color: var(--expired-text); }
     ul { padding-left: 1.2rem; color: var(--muted); margin-top: 0.5rem; }
-    li { margin-bottom: 0.3rem; }
+    li { margin-bottom: 0.35rem; }
+    .skill-group { margin-bottom: 1rem; }
+    .skill-group:last-child { margin-bottom: 0; }
+    .skill-label {
+      font-size: 0.82rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      margin-bottom: 0.45rem;
+    }
     .chips { display: flex; flex-wrap: wrap; gap: 0.5rem; }
     .chip {
       background: var(--chip);
@@ -100,34 +142,79 @@
 <body>
   <main>
     <header>
-      <h1>Rajendran Radhakrishnan</h1>
-      <p class="role">Specialist in Cloud Engineering · LTIMindtree</p>
-      <p class="meta">Tamil Nadu, India</p>
-      <p class="summary">
-        Cloud engineering specialist focused on reliable backend architecture,
-        cross-platform mobile builds, and practical automation tooling.
+      <h1>Radhakrishnan Rajendiran</h1>
+      <p class="role">Specialist - Cloud Engineering · LTIMindtree</p>
+      <p class="meta">Chennai, Tamil Nadu, India</p>
+      <p class="headline">
+        Java · Microservices · Spring Boot · AWS · REST · SOAP · SQL · NoSQL · MuleSoft ESB · Messaging Queues
       </p>
       <nav class="links">
-        <a class="btn primary" href="resume.pdf" target="_blank">Download Resume</a>
-        <a class="btn" href="mailto:hello@example.com">Email Me</a>
-        <a class="btn" href="https://github.com/yourusername" target="_blank" rel="noopener">GitHub</a>
-        <a class="btn" href="https://www.linkedin.com/in/your-profile" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn primary" href="resume.pdf" target="_blank" rel="noopener noreferrer">Download Resume</a>
+        <a class="btn" href="mailto:radhakrishnan565@gmail.com">Email Me</a>
+        <a class="btn" href="https://github.com/radhakrishnandev" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/radhakrishnan-r-9042/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
       </nav>
     </header>
+
+    <section id="about">
+      <h2>About</h2>
+      <div class="card">
+        <ul>
+          <li>Full-stack development experience with Spring Boot, Angular, AngularJS, MongoDB, and SQL.</li>
+          <li>Experience building high-performance, scalable Java EE frameworks covering the Service Layer, Data Access Layer, and Security.</li>
+          <li>Developed web application screens using AngularJS and Angular.</li>
+          <li>Hands-on experience with NoSQL databases including MongoDB.</li>
+          <li>Built a highly secured MongoDB data layer supporting transaction management, validations, and encryption at both the REST API and data levels.</li>
+        </ul>
+      </div>
+    </section>
 
     <section id="experience">
       <h2>Experience</h2>
       <div class="card">
         <div class="card-head">
-          <h3>Specialist in Cloud Engineering — LTIMindtree</h3>
-          <span class="meta">Start Year – Present</span>
+          <h3>Specialist - Cloud Engineering — LTIMindtree</h3>
+          <span class="meta">Nov 2022 – Present</span>
         </div>
+        <p class="meta">Full-time · Chennai, Tamil Nadu, India</p>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <h3>Senior Associate Consultant — Infosys</h3>
+          <span class="meta">May 2021 – Nov 2022</span>
+        </div>
+        <p class="meta">Full-time</p>
+        <p class="submeta">Focus: Java Microservice</p>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <h3>Programming Analyst — Cognizant</h3>
+          <span class="meta">Jun 2018 – Apr 2021</span>
+        </div>
+        <p class="meta">Full-time · Chennai, Tamil Nadu, India</p>
         <ul>
-          <li>Add a concise outcome bullet highlighting your core cloud responsibilities and impact.</li>
-          <li>Add a second bullet covering automation, architecture, reliability, or delivery wins.</li>
+          <li>Full-stack developer working with Java, Angular, Microservices, and MuleSoft ESB.</li>
         </ul>
       </div>
-      <!-- Copy the .card block above to add earlier roles -->
+
+      <div class="card">
+        <div class="card-head">
+          <h3>Associate Software Developer — Thomson Digital Pvt Ltd</h3>
+          <span class="meta">Aug 2017 – Jun 2018</span>
+        </div>
+        <p class="meta">Full-time · Chennai, Tamil Nadu, India</p>
+        <p class="submeta">Focus: Java Microservice</p>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <h3>Associate Developer — Mavens i Softech Solutions Private Limited</h3>
+          <span class="meta">Nov 2015 – Jul 2017</span>
+        </div>
+        <p class="submeta">Focus: Java Microservice</p>
+      </div>
     </section>
 
     <section id="projects">
@@ -155,18 +242,99 @@
       </div>
     </section>
 
+    <section id="certifications">
+      <h2>Licenses &amp; Certifications</h2>
+      <div class="card">
+        <div class="card-head">
+          <h3>AWS Certified Solutions Architect – Associate <span class="badge active">Active</span></h3>
+          <span class="meta">Issued Jan 2024 · Expires Jan 2027</span>
+        </div>
+        <p class="meta">Amazon Web Services (AWS)</p>
+        <a class="cert-link" href="https://www.credly.com/badges/9e2ded50-3649-4b02-8875-bb288d2770c2/linked_in_profile" target="_blank" rel="noopener noreferrer">Show credential →</a>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <h3>AWS Certified Developer – Associate <span class="badge expired">Expired</span></h3>
+          <span class="meta">Issued Sep 2023 · Expired Sep 2026</span>
+        </div>
+        <p class="meta">Amazon Web Services (AWS)</p>
+        <a class="cert-link" href="https://www.credly.com/badges/86c3f319-379b-46c8-b9bc-18d8d77247ff/linked_in_profile" target="_blank" rel="noopener noreferrer">Show credential →</a>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <h3>MuleSoft Certified Developer <span class="badge expired">Expired</span></h3>
+          <span class="meta">Issued Dec 2023 · Expired Dec 2025</span>
+        </div>
+        <p class="meta">MuleSoft</p>
+        <a class="cert-link" href="https://www.salesforce.com/trailblazer/radhakrishnanrajendiran" target="_blank" rel="noopener noreferrer">Show credential →</a>
+      </div>
+    </section>
+
+    <section id="awards">
+      <h2>Honors &amp; Awards</h2>
+      <div class="card">
+        <div class="card-head">
+          <h3>Excellence – Award</h3>
+          <span class="meta">LTIMindtree</span>
+        </div>
+        <p class="meta">Excellence in project delivery</p>
+      </div>
+      <div class="card">
+        <div class="card-head">
+          <h3>Ilead Certified</h3>
+          <span class="meta">LTIMindtree</span>
+        </div>
+        <p class="meta">Ilead program certified</p>
+      </div>
+    </section>
+
     <section id="skills">
       <h2>Skills</h2>
-      <div class="chips">
-        <span class="chip">Cloud Engineering</span>
-        <span class="chip">Python</span>
-        <span class="chip">Flutter &amp; Dart</span>
-        <span class="chip">WebRTC</span>
-        <span class="chip">NestJS</span>
-        <span class="chip">PostgreSQL</span>
-        <span class="chip">React</span>
-        <span class="chip">GitHub Actions</span>
-        <span class="chip">VS Code</span>
+      <div class="skill-group">
+        <p class="skill-label">Backend, Integration &amp; Cloud</p>
+        <div class="chips">
+          <span class="chip">Java</span>
+          <span class="chip">Spring Boot</span>
+          <span class="chip">Microservices</span>
+          <span class="chip">Java Microservice</span>
+          <span class="chip">J2EE Web Services</span>
+          <span class="chip">Mule ESB</span>
+          <span class="chip">AWS</span>
+          <span class="chip">REST &amp; SOAP</span>
+          <span class="chip">Messaging Queues</span>
+          <span class="chip">Full-Stack Development</span>
+          <span class="chip">SDLC</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <p class="skill-label">Data, Caching &amp; Reporting</p>
+        <div class="chips">
+          <span class="chip">SQL</span>
+          <span class="chip">MySQL</span>
+          <span class="chip">PostgreSQL</span>
+          <span class="chip">NoSQL</span>
+          <span class="chip">MongoDB</span>
+          <span class="chip">ElasticSearch</span>
+          <span class="chip">Redis</span>
+          <span class="chip">Memcached</span>
+          <span class="chip">Jasper Reports</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <p class="skill-label">Frontend &amp; Additional Stack</p>
+        <div class="chips">
+          <span class="chip">Angular</span>
+          <span class="chip">Angular 9</span>
+          <span class="chip">AngularJS</span>
+          <span class="chip">Python</span>
+          <span class="chip">Flutter &amp; Dart</span>
+          <span class="chip">WebRTC</span>
+          <span class="chip">NestJS</span>
+          <span class="chip">React</span>
+          <span class="chip">GitHub Actions</span>
+        </div>
       </div>
     </section>
 
@@ -174,15 +342,14 @@
       <h2>Education</h2>
       <div class="card">
         <div class="card-head">
-          <h3>Degree &amp; Specialization</h3>
-          <span class="meta">Graduation Year</span>
+          <h3>Master of Computer Applications (MCA) — Computer Engineering</h3>
         </div>
-        <p class="meta">College or University Name</p>
+        <p class="meta">University of Madras</p>
       </div>
     </section>
 
     <footer>
-      <p>© 2026 Rajendran Radhakrishnan</p>
+      <p>© 2026 Radhakrishnan Rajendiran</p>
     </footer>
   </main>
 </body>
